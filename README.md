@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @tarekch12
 - 👀 I’m interested in mobile development
-- 🌱 I’m currently learning FLUTTER 
 
 <!---
 tarekch12/tarekch12 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
